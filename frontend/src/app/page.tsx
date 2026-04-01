@@ -4,6 +4,7 @@ import { ConnectButton } from "@rainbow-me/rainbowkit";
 import { ContractBalance } from "@/components/ContractBalance";
 import { RecipientList } from "@/components/RecipientList";
 import { WalletInfo } from "@/components/WalletInfo";
+import { OwnerPanel } from "@/components/OwnerPanel";
 import { useAccount } from "wagmi";
 
 export default function Home() {
@@ -23,6 +24,7 @@ export default function Home() {
         <ContractBalance />
         {isConnected && <WalletInfo />}
         <RecipientList />
+        {isConnected && <OwnerPanel />}
       </div>
 
       <footer className="mt-16 text-center text-xs text-gray-600">
