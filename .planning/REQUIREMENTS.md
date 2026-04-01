@@ -74,12 +74,36 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| (populated during roadmap creation) | | |
+| CORE-01 | Phase 1 — Contract Foundation | Pending |
+| CORE-02 | Phase 1 — Contract Foundation | Pending |
+| CORE-03 | Phase 1 — Contract Foundation | Pending |
+| CORE-04 | Phase 1 — Contract Foundation | Pending |
+| CORE-05 | Phase 1 — Contract Foundation | Pending |
+| CORE-06 | Phase 1 — Contract Foundation | Pending |
+| SEC-01  | Phase 1 — Contract Foundation | Pending |
+| SEC-02  | Phase 1 — Contract Foundation | Pending |
+| SEC-03  | Phase 1 — Contract Foundation | Pending |
+| SEC-04  | Phase 1 — Contract Foundation | Pending |
+| SEC-05  | Phase 1 — Contract Foundation | Pending |
+| TEST-01 | Phase 1 — Contract Foundation | Pending |
+| TEST-02 | Phase 1 — Contract Foundation | Pending |
+| TEST-03 | Phase 1 — Contract Foundation | Pending |
+| TEST-04 | Phase 1 — Contract Foundation | Pending |
+| WALL-01 | Phase 2 — Frontend Shell | Pending |
+| WALL-02 | Phase 2 — Frontend Shell | Pending |
+| WALL-03 | Phase 2 — Frontend Shell | Pending |
+| DISP-01 | Phase 2 — Frontend Shell | Pending |
+| DISP-02 | Phase 2 — Frontend Shell | Pending |
+| DISP-03 | Phase 2 — Frontend Shell | Pending |
+| OWN-01  | Phase 3 — Owner Panel and Demo Polish | Pending |
+| OWN-02  | Phase 3 — Owner Panel and Demo Polish | Pending |
+| OWN-03  | Phase 3 — Owner Panel and Demo Polish | Pending |
+| OWN-04  | Phase 3 — Owner Panel and Demo Polish | Pending |
 
 **Coverage:**
-- v1 requirements: 20 total
-- Mapped to phases: 0
-- Unmapped: 20 ⚠️
+- v1 requirements listed: 25 (file header stated 20; all listed requirements are mapped)
+- Mapped to phases: 25
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-04-01*
